@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+    <head>
+        <title>Student Registraction Form</title>
+        <!-- Bootstrap CSS -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+		<!-- Bootstrap Icons -->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+        <style>
+            body{
+                background: linear-gradient(to right, #667eea, #764ba2);
+            }
+
+            .card{
+                border-radius: 10px;
+            }
+
+            .btn-register{
+                color: white;
+                background: linear-gradient(to right, #667eea, #764ba2);
+            }
+            .is-valid{
+                border: 2px solid #dc3545;
+            }
+            .is-invalid{
+                border: 2px solid #198754;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container ">
+            <div class="row justify-content-center ">
+                <div class="col-lg-8 col-md-10">
+                    <div class="card p-4 mt-4">
+                        <div class="text-center mb-4">
+                            <h2 class="fw-bold">Student Registration</h2>
+                            <p class="text-muted">Create your academic profile</p>
+                        </div>
+                        <form action="">
+                            <div class="row">
+                                <!-- First Name -->
+                                <div class="col-md-6">
+                                    <label class="form-label">First Name</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text icon-box">
+                                            <i class="bi bi-person"></i>
+                                        </span>
+                                        <input id="first-name" class="form-control" type="text" placeholder="Enter First Name">
+                                    </div>
+                                    <small class="text-danger" id="firstNameErr">
+                                    </small>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Last Name</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text icon-box">
+                                            <i class="bi bi-person"></i>
+                                        </span>
+                                        <input id="last-name" class="form-control" type="text" placeholder="Enter Last Name">
+                                    </div>
+                                    <small class="text-danger" id="lastNameErr">
+                                    </small>
+                                </div>
+                            </div>
+                            <div class="row">
+                                
+                                <div class="col-md-6">
+                                    <label class="form-label">Email</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text icon-box">
+                                            <i class="bi bi-envelope"></i>
+                                        </span>
+                                        <input class="form-control" type="text" placeholder="Enter Email">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Mobile Number</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text icon-box">
+                                            <i class="bi bi-phone"></i>
+                                        </span>
+                                        <input class="form-control" type="tel" placeholder="Mobile Number">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <label class="form-label">Course</label>
+                                    <div class="input-group">
+                                        <select class="form-select">
+                                            <option selected disabled>---Select Course---</option>
+                                            <option value="CSE">CSE</option>
+                                            <option value="AI">AI</option>
+                                            <option value="IT">IT</option>
+                                            <option value="CyberSecurity">CyberSecurity</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Year</label>
+                                    <div class="input-group">
+                                        <select class="form-select">
+                                            <option selected disabled>---Select Year---</option>
+                                            <option value="1">First Year</option>
+                                            <option value="2">Second Year</option>
+                                            <option value="3">Third Year</option>
+                                            <option value="4">Fourth Year</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    
+                                    <label class="form-label">Password</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text icon-box">
+                                            <i class="bi bi-lock"></i>
+                                        </span>
+                                        <input class="form-control" type="password" placeholder="Enter Password">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Confirm Password</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text icon-box">
+                                            <i class="bi bi-lock-fill"></i>
+                                        </span>
+                                        <input class="form-control" type="password" placeholder="Re-enter Password">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox">
+                                    <label class="form-labeled">I agree to the 
+                                        <a href="#">terms and conditions</a>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-12 text-center mt-4">
+                                <button id="register" class="btn btn-register" type="submit" style="background-color: rgb(160, 60, 200);">Register Now!</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Toast or Modal -->
+         <div class="toast-container position-fixed top-0 end-0 p-3">
+            <div id="successToast" class="toast">
+                <div class="toast-header bg-success text-white">
+                    <strong>Registration</strong>
+                    <button class="btn-close btn-close-white" data-bs-dismiss="toast"></button>
+                </div>
+                <div class="toast-body">
+                    Student Registered Successfully!!!
+                </div>
+            </div>
+         </div>
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <script>
+           
+            $(function() {
+                let users = JSON.parse(localStorage.getItem("users"));
+                
+                function validationFirstName(){
+                    let firstName = $("#first-name").val();
+                    if(firstName === ""){
+                        $("#firstNameErr").text("First Name is Required");
+                        $("#first-name").addClass("is-invalid").removeClass("is-valid");
+                        return false;
+                    }
+                    $("#firstNameErr").text("");
+                    $("#first-name").addClass("is-valid").removeClass("is-invalid");
+                    return true;
+                }
+
+                function validationLastName(){
+                    let lastName = $("#last-name").val();
+                    if(lastName === ""){
+                        $("#lastNameErr").text("Last Name is Required");
+                        $("#last-name").addClass("is-invalid").removeClass("is-valid");
+                        return false;
+                    }
+                    $("#lastNameErr").text("");
+                    $("#last-name").addClass("is-valid").removeClass("is-invalid");
+                    return true;
+                }   
+
+                function checkForm(){
+                    let valid = validationFirstName() & validationLastName();
+                    $("#register").prop("disabled", !valid);
+                }
+
+                // key handling is ke press in the input
+                $("input").keyup(checkForm);
+
+                // button click
+                $("#register").click(function(){
+
+                    if(!checkForm) return;
+                    let user = {
+                        name : $("#first-name").val(),
+                        lname : $("#last-name").val()
+                    };
+
+                    users.push(user);
+                    localStorage.setItem("users", JSON.stringify(users));
+
+                    new bootstrap.Toast($("#successToast")).show();
+
+                    $("input").val("").removeClass("is-valid");
+                    $("#register").prop("disabled", true);
+                });
+            });
+        </script>
+    </body>
+</html>

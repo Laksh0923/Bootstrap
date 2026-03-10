@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing</title>
+
+<!-- Bootstrap 5 CDN -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background: linear-gradient(to bottom,#0f172a,#1e293b);
+    color:white;
+}
+
+.card{
+    background-color:#1e293b;
+    border:1px solid #334155;
+}
+
+.table{
+    background-color:black;
+}
+
+footer{
+    margin-top:80px;
+    padding:40px 0;
+    border-top:1px solid #334155;
+}
+
+.navbar{
+    border-bottom:1px solid #334155;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+<div class="container">
+<a class="navbar-brand" href="#">B Pricing example</a>
+
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#">Features</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Enterprise</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Support</a></li>
+<li class="nav-item"><a class="nav-link active" href="#">Pricing</a></li>
+</ul>
+
+</div>
+</nav>
+
+
+<!-- Header -->
+<div class="container text-center py-5">
+<h1 class="display-5">Pricing</h1>
+<p class="text-secondary">
+Quickly build an effective pricing table for your potential customers with
+this Bootstrap example. It's built with default Bootstrap components and
+utilities with little customization.
+</p>
+</div>
+
+
+<!-- Pricing Cards -->
+<div class="container">
+<div class="row text-center g-4">
+
+<!-- Free -->
+<div class="col-md-4">
+<div class="card p-4">
+<h4 class="text-white">Free</h4>
+<h2 class="text-white">$0 <small class="text-white">/mo</small></h2>
+<ul class="list-unstyled mt-3 mb-4 text-white">
+<li>10 users included</li>
+<li>2 GB of storage</li>
+<li>Email support</li>
+<li>Help center access</li>
+</ul>
+<button class="btn btn-outline-primary w-100">Sign up for free</button>
+</div>
+</div>
+
+<!-- Pro -->
+<div class="col-md-4">
+<div class="card p-4">
+<h4 class="text-white">Pro</h4>
+<h2 class="text-white">$15 <small class="text-white">/mo</small></h2>
+<ul class="list-unstyled mt-3 mb-4 text-white">
+<li>20 users included</li>
+<li>10 GB of storage</li>
+<li>Priority email support</li>
+<li>Help center access</li>
+</ul>
+<button class="btn btn-primary w-100">Get started</button>
+</div>
+</div>
+
+<!-- Enterprise -->
+<div class="col-md-4">
+<div class="card p-4 border-primary">
+<h4 class="text-white">Enterprise</h4>
+<h2 class="text-white">$29 <small class="text-white">/mo</small></h2>
+<ul class="list-unstyled mt-3 mb-4 text-white">
+<li>30 users included</li>
+<li>15 GB of storage</li>
+<li>Phone and email support</li>
+<li>Help center access</li>
+</ul>
+<button class="btn btn-primary w-100">Contact us</button>
+</div>
+</div>
+
+</div>
+</div>
+
+
+
+<!-- Compare Plans -->
+<div class="container mt-5">
+
+<h2 class="text-center mb-4">Compare plans</h2>
+
+<div class="table-responsive">
+<table class="table text-center">
+
+<thead>
+<tr>
+<th></th>
+<th>Free</th>
+<th>Pro</th>
+<th>Enterprise</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<th class="text-start">Public</th>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<th class="text-start">Private</th>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<th class="text-start">Permissions</th>
+<td>✓</td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<th class="text-start">Sharing</th>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<th class="text-start">Unlimited members</th>
+<td></td>
+<td>✓</td>
+<td>✓</td>
+</tr>
+
+<tr>
+<th class="text-start">Extra security</th>
+<td></td>
+<td></td>
+<td>✓</td>
+</tr>
+
+</tbody>
+
+</table>
+</div>
+</div>
+
+
+
+<!-- Footer -->
+<footer>
+<div class="container">
+
+<div class="row">
+
+<div class="col-md-3">
+<h5>Features</h5>
+<ul class="list-unstyled text-secondary">
+<li>Cool stuff</li>
+<li>Random feature</li>
+<li>Team feature</li>
+<li>Stuff for developers</li>
+<li>Another one</li>
+<li>Last time</li>
+</ul>
+</div>
+
+<div class="col-md-3">
+<h5>Resources</h5>
+<ul class="list-unstyled text-secondary">
+<li>Resource</li>
+<li>Resource name</li>
+<li>Another resource</li>
+<li>Final resource</li>
+</ul>
+</div>
+
+<div class="col-md-3">
+<h5>About</h5>
+<ul class="list-unstyled text-secondary">
+<li>Team</li>
+<li>Locations</li>
+<li>Privacy</li>
+<li>Terms</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</footer>
+
+</body>
+</html>

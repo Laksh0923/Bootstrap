@@ -1,16 +1,16 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
     <head>
         <title>Student Registraction Form</title>
-        <!-- Bootstrap CSS -->
+        
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-		<!-- Bootstrap Icons -->
+		
 		<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
 
         <style>
             body{
                 background: linear-gradient(to right, #667eea, #764ba2);
-            }
+            } 
 
             .card{
                 border-radius: 10px;
@@ -39,7 +39,7 @@
                         </div>
                         <form action="">
                             <div class="row">
-                                <!-- First Name -->
+                                
                                 <div class="col-md-6">
                                     <label class="form-label">First Name</label>
                                     <div class="input-group">
@@ -147,7 +147,7 @@
                 </div>
             </div>
         </div>
-        <!-- Toast or Modal -->
+        
          <div class="toast-container position-fixed top-0 end-0 p-3">
             <div id="successToast" class="toast">
                 <div class="toast-header bg-success text-white">
@@ -160,7 +160,6 @@
             </div>
          </div>
 
-        <!-- Bootstrap JS -->
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
         <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
@@ -221,4 +220,408 @@
             });
         </script>
     </body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Student Registration Form</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background: linear-gradient(to right, #667eea, #764ba2);
+      }
+
+      .card {
+        border-radius: 10px;
+      }
+
+      .btn-register {
+        color: white;
+        background: linear-gradient(to right, #667eea, #764ba2);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 col-md-10">
+          <div class="card p-4 mt-4">
+            <div class="text-center mb-4">
+              <h2 class="fw-bold">Student Registration</h2>
+              <p class="text-muted">Create your academic profile</p>
+            </div>
+
+            <form>
+              <div class="row">
+                <div class="col-md-6">
+                  <label class="form-label">First Name</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-person"></i>
+                    </span>
+                    <input
+                      id="firstName"
+                      class="form-control"
+                      type="text"
+                      placeholder="Enter First Name"
+                    />
+                  </div>
+                  <small class="text-danger" id="firstNameErr"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Last Name</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-person"></i>
+                    </span>
+                    <input
+                      id="lastName"
+                      class="form-control"
+                      type="text"
+                      placeholder="Enter Last Name"
+                    />
+                  </div>
+                  <small class="text-danger" id="lastNameErr"></small>
+                </div>
+              </div>
+
+              <div class="row mt-2">
+                <div class="col-md-6">
+                  <label class="form-label">Email</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-envelope"></i>
+                    </span>
+                    <input
+                      id="email"
+                      class="form-control"
+                      type="text"
+                      placeholder="Enter Email"
+                    />
+                  </div>
+                  <small class="text-danger" id="emailErr"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Mobile Number</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-phone"></i>
+                    </span>
+                    <input
+                      id="mobile"
+                      class="form-control"
+                      type="tel"
+                      placeholder="Mobile Number"
+                    />
+                  </div>
+                  <small class="text-danger" id="mobileErr"></small>
+                </div>
+              </div>
+
+              <div class="row mt-2">
+                <div class="col-md-6">
+                  <label class="form-label">Course</label>
+                  <select id="course" class="form-select">
+                    <option selected disabled value="">
+                      ---Select Course---
+                    </option>
+                    <option value="CSE">CSE</option>
+                    <option value="AI">AI</option>
+                    <option value="IT">IT</option>
+                    <option value="CyberSecurity">CyberSecurity</option>
+                  </select>
+                  <small class="text-danger" id="courseErr"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Year</label>
+                  <select id="year" class="form-select">
+                    <option selected disabled value="">
+                      ---Select Year---
+                    </option>
+                    <option value="1">First Year</option>
+                    <option value="2">Second Year</option>
+                    <option value="3">Third Year</option>
+                    <option value="4">Fourth Year</option>
+                  </select>
+                  <small class="text-danger" id="yearErr"></small>
+                </div>
+              </div>
+
+              <div class="row mt-2">
+                <div class="col-md-6">
+                  <label class="form-label">Password</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-lock"></i>
+                    </span>
+                    <input
+                      id="password"
+                      class="form-control"
+                      type="password"
+                      placeholder="Enter Password"
+                    />
+                  </div>
+                  <small class="text-danger" id="passwordErr"></small>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Confirm Password</label>
+                  <div class="input-group">
+                    <span class="input-group-text">
+                      <i class="bi bi-lock-fill"></i>
+                    </span>
+                    <input
+                      id="confirmPassword"
+                      class="form-control"
+                      type="password"
+                      placeholder="Re-enter Password"
+                    />
+                  </div>
+                  <small class="text-danger" id="confirmErr"></small>
+                </div>
+              </div>
+
+              <div class="col-md-12 mt-3">
+                <div class="form-check">
+                  <input id="terms" class="form-check-input" type="checkbox" />
+                  <label class="form-check-label">
+                    I agree to the <a href="#">terms and conditions</a>
+                  </label>
+                </div>
+
+                <small class="text-danger" id="termsErr"></small>
+              </div>
+
+              <div class="col-md-12 text-center mt-4">
+                <button id="register" class="btn btn-register" type="submit">
+                  Register Now!
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+
+    <div class="toast-container position-fixed top-0 end-0 p-3">
+      <div id="successToast" class="toast">
+        <div class="toast-header bg-success text-white">
+          <strong>Registration</strong>
+          <button
+            class="btn-close btn-close-white"
+            data-bs-dismiss="toast"
+          ></button>
+        </div>
+
+        <div class="toast-body">Student Registered Successfully!!!</div>
+      </div>
+    </div>
+
+    <!-- JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script>
+      $(function () {
+        let users = JSON.parse(localStorage.getItem("users")) || [];
+
+        function validateFirstName() {
+          let val = $("#firstName").val().trim();
+
+          if (val == "") {
+            $("#firstNameErr").text("First Name Required");
+            $("#firstName").addClass("is-invalid").removeClass("is-valid");
+            return false;
+          }
+
+          $("#firstNameErr").text("");
+          $("#firstName").addClass("is-valid").removeClass("is-invalid");
+          return true;
+        }
+
+        function validateLastName() {
+          let val = $("#lastName").val().trim();
+
+          if (val == "") {
+            $("#lastNameErr").text("Last Name Required");
+            $("#lastName").addClass("is-invalid").removeClass("is-valid");
+            return false;
+          }
+
+          $("#lastNameErr").text("");
+          $("#lastName").addClass("is-valid").removeClass("is-invalid");
+          return true;
+        }
+
+        function validateEmail() {
+          let val = $("#email").val();
+          let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+          if (val == "") {
+            $("#emailErr").text("Email Required");
+            $("#email").addClass("is-invalid").removeClass("is-valid");
+            return false;
+          }
+
+          if (!pattern.test(val)) {
+            $("#emailErr").text("Enter Valid Email");
+            $("#email").addClass("is-invalid").removeClass("is-valid");
+            return false;
+          }
+
+          $("#emailErr").text("");
+          $("#email").addClass("is-valid").removeClass("is-invalid");
+          return true;
+        }
+
+        function validateMobile() {
+          let val = $("#mobile").val();
+          let pattern = /^[0-9]{10}$/;
+
+          if (!pattern.test(val)) {
+            $("#mobileErr").text("Enter 10 Digit Mobile");
+            $("#mobile").addClass("is-invalid").removeClass("is-valid");
+            return false;
+          }
+
+          $("#mobileErr").text("");
+          $("#mobile").addClass("is-valid").removeClass("is-invalid");
+          return true;
+        }
+
+        function validateCourse() {
+          let val = $("#course").val();
+
+          if (!val) {
+            $("#courseErr").text("Select Course");
+            $("#course").addClass("is-invalid").removeClass("is-valid");
+            return false;
+          }
+
+          $("#courseErr").text("");
+          $("#course").addClass("is-valid").removeClass("is-invalid");
+          return true;
+        }
+
+        function validateYear() {
+          let val = $("#year").val();
+
+          if (!val) {
+            $("#yearErr").text("Select Year");
+            $("#year").addClass("is-invalid").removeClass("is-valid");
+            return false;
+          }
+
+          $("#yearErr").text("");
+          $("#year").addClass("is-valid").removeClass("is-invalid");
+          return true;
+        }
+
+        function validatePassword() {
+          let val = $("#password").val();
+
+          if (val.length < 6) {
+            $("#passwordErr").text("Password must be 6 characters");
+            $("#password").addClass("is-invalid").removeClass("is-valid");
+            return false;
+          }
+
+          $("#passwordErr").text("");
+          $("#password").addClass("is-valid").removeClass("is-invalid");
+          return true;
+        }
+
+        function validateConfirm() {
+          let p = $("#password").val();
+          let c = $("#confirmPassword").val();
+
+          if (p !== c || c == "") {
+            $("#confirmErr").text("Passwords do not match");
+            $("#confirmPassword")
+              .addClass("is-invalid")
+              .removeClass("is-valid");
+            return false;
+          }
+
+          $("#confirmErr").text("");
+          $("#confirmPassword").addClass("is-valid").removeClass("is-invalid");
+          return true;
+        }
+
+        function validateTerms() {
+          if (!$("#terms").is(":checked")) {
+            $("#termsErr").text("Accept Terms");
+            return false;
+          }
+
+          $("#termsErr").text("");
+          return true;
+        }
+
+        function checkForm() {
+          return (
+            validateFirstName() &&
+            validateLastName() &&
+            validateEmail() &&
+            validateMobile() &&
+            validateCourse() &&
+            validateYear() &&
+            validatePassword() &&
+            validateConfirm() &&
+            validateTerms()
+          );
+        }
+
+        $("input,select").keyup(checkForm);
+        $("input,select").change(checkForm);
+
+        $("#register").click(function (e) {
+          e.preventDefault();
+
+          if (!checkForm()) return;
+
+          let user = {
+            fname: $("#firstName").val(),
+            lname: $("#lastName").val(),
+            email: $("#email").val(),
+            mobile: $("#mobile").val(),
+            course: $("#course").val(),
+            year: $("#year").val(),
+          };
+
+          users.push(user);
+
+          localStorage.setItem("users", JSON.stringify(users));
+
+          let toast = new bootstrap.Toast(
+            document.getElementById("successToast"),
+          );
+          toast.show();
+
+          $("input").val("").removeClass("is-valid");
+          $("select").val("");
+        });
+      });
+    </script>
+  </body>
 </html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Student Dashboard</title>
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#f5f6f8;
+}
+
+/* Sidebar */
+.sidebar{
+min-height:100vh;
+background:#f1f1f1;
+}
+
+/* Cards hover */
+.card:hover{
+transform:translateY(-3px);
+transition:0.3s;
+}
+
+/* Sticky navbar */
+.navbar{
+z-index:1000;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-dark bg-primary sticky-top">
+<div class="container-fluid">
+
+<button class="btn btn-outline-light d-md-none" data-bs-toggle="offcanvas" data-bs-target="#sidebarMenu">
+<i class="bi bi-list"></i>
+</button>
+
+<span class="navbar-brand mb-0 h1">E-Learning Dashboard</span>
+
+</div>
+</nav>
+
+
+<div class="container-fluid">
+
+<div class="row">
+
+<!-- Sidebar Desktop -->
+<div class="col-md-2 sidebar p-3 d-none d-md-block">
+
+<h5 class="fw-bold">Menu</h5>
+
+<ul class="nav flex-column">
+
+<li class="nav-item mb-2">
+<a class="nav-link text-dark" href="#">Dashboard</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-dark" href="#">My Courses</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-dark" href="#">Assignments</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-dark" href="#">Profile</a>
+</li>
+
+</ul>
+
+</div>
+
+
+<!-- Mobile Sidebar -->
+<div class="offcanvas offcanvas-start" id="sidebarMenu">
+
+<div class="offcanvas-header">
+<h5>Menu</h5>
+<button class="btn-close" data-bs-dismiss="offcanvas"></button>
+</div>
+
+<div class="offcanvas-body">
+
+<ul class="nav flex-column">
+
+<li class="nav-item mb-2">
+<a class="nav-link text-dark" href="#">Dashboard</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-dark" href="#">My Courses</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-dark" href="#">Assignments</a>
+</li>
+
+<li class="nav-item mb-2">
+<a class="nav-link text-dark" href="#">Profile</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+
+<!-- Main Content -->
+<div class="col-md-10 p-4">
+
+<div class="container">
+
+<h3 class="mb-4">My Courses</h3>
+
+<!-- Course Cards -->
+<div class="row g-4">
+
+<!-- Card 1 -->
+<div class="col-12 col-md-6 col-lg-4">
+
+<div class="card shadow-sm">
+
+<div class="card-body">
+
+<h5 class="card-title">Data Structures</h5>
+
+<p class="card-text">
+Learn stacks, queues, trees, and graphs.
+</p>
+
+<div class="progress">
+<div class="progress-bar bg-primary" style="width:70%">
+70%
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- Card 2 -->
+<div class="col-12 col-md-6 col-lg-4">
+
+<div class="card shadow-sm">
+
+<div class="card-body">
+
+<h5 class="card-title">Web Development</h5>
+
+<p class="card-text">
+HTML, CSS, Bootstrap, and JavaScript.
+</p>
+
+<div class="progress">
+<div class="progress-bar bg-success" style="width:45%">
+45%
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+
+<!-- Card 3 -->
+<div class="col-12 col-md-6 col-lg-4">
+
+<div class="card shadow-sm">
+
+<div class="card-body">
+
+<h5 class="card-title">AI Fundamentals</h5>
+
+<p class="card-text">
+Introduction to AI & ML concepts.
+</p>
+
+<div class="progress">
+<div class="progress-bar bg-warning" style="width:30%">
+30%
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+
+
+<!-- Progress and Deadlines -->
+<h3 class="mt-5 mb-4">Progress & Deadlines</h3>
+
+<div class="d-grid gap-3"
+style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));">
+
+<!-- Assignment -->
+<div class="card shadow-sm">
+
+<div class="card-body">
+
+<h6 class="fw-bold">Assignment Due</h6>
+
+<p>DSA – Linked List</p>
+
+<span class="badge bg-danger">
+Tomorrow
+</span>
+
+</div>
+
+</div>
+
+<!-- Quiz -->
+<div class="card shadow-sm">
+
+<div class="card-body">
+
+<h6 class="fw-bold">Quiz Scheduled</h6>
+
+<p>Web Development</p>
+
+<span class="badge bg-warning text-dark">
+In 2 Days
+</span>
+
+</div>
+
+</div>
+
+
+<!-- Project -->
+<div class="card shadow-sm">
+
+<div class="card-body">
+
+<h6 class="fw-bold">Project Review</h6>
+
+<p>AI Mini Project</p>
+
+<span class="badge bg-success">
+Completed
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+
+<!-- Footer -->
+<footer class="text-center mt-4 p-3 bg-light">
+<p class="mb-0">© 2026 Student Dashboard</p>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
